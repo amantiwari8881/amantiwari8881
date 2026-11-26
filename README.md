@@ -45,10 +45,14 @@
 
 **⚙️ Tools & Platforms**
 
-<p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
 ---
@@ -68,19 +72,24 @@
 
 ### 📊 GitHub Statistics
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=amantiwari8881&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amantiwari8881&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="80%" src="https://streak-stats.demolab.com?user=amantiwari8881&theme=tokyonight&hide_border=true" />
-</p>
-
 ---
 
 <p align="center">
-  <b>💡 Quality is never an accident; it is always the result of testing.</b>
+  <img 
+    src="https://github-readme-stats.vercel.app/api?username=amantiwari8881&show_icons=true&theme=tokyonight&hide_border=true"
+    width="49%"
+    height="195"
+  />
+  <img 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=amantiwari8881&layout=compact&theme=tokyonight&hide_border=true"
+    width="49%"
+    height="195"
+  />
 </p>
 
-<h3 align="center">Thanks for visiting my profile! 😊</h3>
+<p align="center">
+  <img 
+    src="https://streak-stats.demolab.com?user=amantiwari8881&theme=tokyonight&hide_border=true"
+    width="80%"
+  />
+</p>
